@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>朝のラジオ (Morning Radio)</title>
+<link>https://dakiishu-boop.github.io/radio-1291dbc53e/</link>
+<description>Daily English radio about energy and climate policy. Two hosts, about 13 minutes. Private listening copy for one student; not a public show.</description>
+<language>en-us</language>
+<atom:link href="https://dakiishu-boop.github.io/radio-1291dbc53e/feed.xml" rel="self" type="application/rss+xml"/>
+<itunes:author>Morning Radio</itunes:author>
+<itunes:summary>Daily English radio about energy and climate policy. Two hosts, about 13 minutes. Private listening copy for one student; not a public show.</itunes:summary>
+<itunes:category text="Education"/>
+<itunes:image href="https://dakiishu-boop.github.io/radio-1291dbc53e/cover.png"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:type>episodic</itunes:type>
+<itunes:block>yes</itunes:block>
+<item>
+<title>12/24 Trust, Gas, and the Wires</title>
+<guid isPermaLink="false">morning-radio-2026-12-24</guid>
+<pubDate>Thu, 24 Dec 2026 06:00:00 +0900</pubDate>
+<description>Topics: Japan&#x27;s regulator hits pause on the Hamaoka reactors; The first Scarborough gas cargo sails to Japan; Why American electricity bills are rising: the transmission story.</description>
+<enclosure url="https://dakiishu-boop.github.io/radio-1291dbc53e/ep/2026-12-24.m4a" length="6107237" type="audio/x-m4a"/>
+<itunes:duration>760</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>12/23 Data Centers, Nuclear Deals, and a Court Win for California</title>
+<guid isPermaLink="false">morning-radio-2026-12-23</guid>
+<pubDate>Wed, 23 Dec 2026 06:00:00 +0900</pubDate>
+<description>Topics: Japan expects data centers to push up electricity demand; Texas approves an Amazon data center beside a nuclear plant; A California court win over clean energy research funding.</description>
+<enclosure url="https://dakiishu-boop.github.io/radio-1291dbc53e/ep/2026-12-23.m4a" length="5346222" type="audio/x-m4a"/>
+<itunes:duration>653</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>12/22 Data Centers, Backup Generators, and Plug-in Solar</title>
+<guid isPermaLink="false">morning-radio-2026-12-22</guid>
+<pubDate>Tue, 22 Dec 2026 06:00:00 +0900</pubDate>
+<description>Topics: Japan wants clean power for its AI boom; Virginia asks data centers to pay for their backup pollution; New York vetoes plug-in solar; Bringing it together.</description>
+<enclosure url="https://dakiishu-boop.github.io/radio-1291dbc53e/ep/2026-12-22.m4a" length="5828623" type="audio/x-m4a"/>
+<itunes:duration>728</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>12/21 Wasted Sunshine, Slow-Boiled Rooftops, and Wind in Court</title>
+<guid isPermaLink="false">morning-radio-2026-12-21</guid>
+<pubDate>Mon, 21 Dec 2026 06:00:00 +0900</pubDate>
+<description>Topics: California&#x27;s slow-boiled rooftop solar; Offshore wind goes to court.</description>
+<enclosure url="https://dakiishu-boop.github.io/radio-1291dbc53e/ep/2026-12-21.m4a" length="6836560" type="audio/x-m4a"/>
+<itunes:duration>835</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>12/20 Sunshine Policy, From Pretoria to the Farm Belt</title>
+<guid isPermaLink="false">morning-radio-2026-12-20</guid>
+<pubDate>Sun, 20 Dec 2026 06:00:00 +0900</pubDate>
+<description>Topics: RD20 heads to Africa; The farm bill brings solar money back; California&#x27;s slow boil.</description>
+<enclosure url="https://dakiishu-boop.github.io/radio-1291dbc53e/ep/2026-12-20.m4a" length="5703741" type="audio/x-m4a"/>
+<itunes:duration>711</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>12/19 Buying a Place in Line</title>
+<guid isPermaLink="false">morning-radio-2026-12-19</guid>
+<pubDate>Sat, 19 Dec 2026 06:00:00 +0900</pubDate>
+<description>Topics: Japan&#x27;s insurance-for-emergency-gas deal; The first gas power plant with carbon capture, in Illinois; California&#x27;s rooftop solar, slowly heating up.</description>
+<enclosure url="https://dakiishu-boop.github.io/radio-1291dbc53e/ep/2026-12-19.m4a" length="6594069" type="audio/x-m4a"/>
+<itunes:duration>805</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>12/18 Wasted Sunshine, Slow-Boiled Rooftops, and Heat from Deep Underground</title>
+<guid isPermaLink="false">morning-radio-2026-12-18</guid>
+<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
+<description>Topics: Japan: Sunshine Nobody Can Use; California: The Slow Boil of Rooftop Solar; Utah: Heat from Deep Underground.</description>
+<enclosure url="https://dakiishu-boop.github.io/radio-1291dbc53e/ep/2026-12-18.m4a" length="7423966" type="audio/x-m4a"/>
+<itunes:duration>927</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>12/17 Waivers, Hot Rocks and Who Pays</title>
+<guid isPermaLink="false">morning-radio-2026-12-17</guid>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0900</pubDate>
+<description>Topics: Japan gets more time on Russian gas; A very big loan for very hot rocks; Georgia asks data centers to cover more fuel costs.</description>
+<enclosure url="https://dakiishu-boop.github.io/radio-1291dbc53e/ep/2026-12-17.m4a" length="6826799" type="audio/x-m4a"/>
+<itunes:duration>832</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>12/16 Who Pays to Build It?</title>
+<guid isPermaLink="false">morning-radio-2026-12-16</guid>
+<pubDate>Wed, 16 Dec 2026 06:00:00 +0900</pubDate>
+<description>Topics: Japan lines up a nuclear plant and two grid plans for new financing; American batteries are booming, and cheaper; America&#x27;s only commercial uranium enricher expands.</description>
+<enclosure url="https://dakiishu-boop.github.io/radio-1291dbc53e/ep/2026-12-16.m4a" length="6991304" type="audio/x-m4a"/>
+<itunes:duration>872</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>12/15 Rates, Rooftops, and Virtual Power Plants</title>
+<guid isPermaLink="false">morning-radio-2026-12-15</guid>
+<pubDate>Tue, 15 Dec 2026 06:00:00 +0900</pubDate>
+<description>Topics: Japan&#x27;s central bank and the price of energy; California is about to tax rooftop solar; Virtual power plants get a legal push.</description>
+<enclosure url="https://dakiishu-boop.github.io/radio-1291dbc53e/ep/2026-12-15.m4a" length="6136478" type="audio/x-m4a"/>
+<itunes:duration>750</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>12/14 Hedging Bets on Oil, Ships and Reactors</title>
+<guid isPermaLink="false">morning-radio-2026-12-14</guid>
+<pubDate>Mon, 14 Dec 2026 06:00:00 +0900</pubDate>
+<description>Topics: Good morning; Japan&#x27;s double bet at the climate summit; California&#x27;s port rules under fire; America&#x27;s nuclear hesitation.</description>
+<enclosure url="https://dakiishu-boop.github.io/radio-1291dbc53e/ep/2026-12-14.m4a" length="6449832" type="audio/x-m4a"/>
+<itunes:duration>807</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+</channel>
+</rss>
